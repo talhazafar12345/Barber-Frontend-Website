@@ -1,0 +1,3048 @@
+APP.JSX
+
+
+import "./CSS/style.css"
+
+import image37 from "./assets/image37.png"
+import {BrowserRouter as Router,Routes,Route,NavLink} from "react-router"
+import User from "./User"
+import UserAdd from "./UserAdd"
+import UserEdit from "./UserEdit"
+import World from "./World"
+import { useState } from "react";
+
+export default function Print() {
+
+
+
+
+
+    const [menuOpen, setMenuOpen] = useState(false);
+    const toggleMenu = () => setMenuOpen(!menuOpen);
+
+  return (
+
+  
+
+      <div className="b1" style={{
+                backgroundImage: `url(${image37})`,
+                backgroundSize: "cover",
+                height: "1030px",
+                backgroundPosition: "left",
+                
+
+              
+            }}>
+
+
+              <nav className="nav">
+              <div className="hair">
+                <h1 style={{  color:"goldenrod"}}>BARBER</h1>
+                <p>Hair Salon</p>
+              </div>
+
+
+              <Router>
+                <div className={`navlink ${menuOpen ? "open" : ""}`}>
+
+              
+                <NavLink className="link" to="/">Home</NavLink>
+                <NavLink  className="link"  to="/services">Services</NavLink>
+                <NavLink  className="link" to="/pricing">Pricing</NavLink>
+                <NavLink  className="link" to="/gallery">Gallery</NavLink>
+                <NavLink  className="link" to="/appointment">Appointment</NavLink>
+                <NavLink  className="link" to="/contact">Contact</NavLink>
+                <button>APPOINTMENT</button>
+
+                  </div>
+
+
+                  <div className="hamburger" onClick={toggleMenu}>
+                            {menuOpen ? "✖" : "☰"}
+                        </div>
+
+                
+
+
+                <Routes>
+                  <Route path="/"></Route>
+                  <Route path="services"></Route>
+                  <Route path="/pricing"></Route>
+                  <Route path="/gallery"></Route>
+                  <Route path="appointment"></Route>
+                  <Route path="/contact"></Route>
+                </Routes>
+
+
+              </Router>
+              </nav>
+
+
+
+
+               <div className="barbers">
+                <h1>BARBERS & HAIR CUTTING</h1>
+                <p>Sit amet consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua suspendisse ultrices gravida</p>
+                <button>EXPLORE OUR SERVICES</button>
+              </div> 
+                 <User />
+                 <UserAdd />  
+                <UserEdit />
+                <World />       
+
+
+        
+      </div>
+     
+  
+  )
+
+}
+
+
+
+
+USER.JSX
+
+
+import image38 from "./assets/image38.png"
+import image39 from "./assets/image39.png"
+import image40 from "./assets/image40.png"
+import image41 from "./assets/image41.png"
+import image42 from "./assets/image42.png"
+import image43 from "./assets/image43.png"
+
+
+export default function User(){
+
+
+
+return(
+      <div>
+
+        
+
+    <div className="service">
+        <h1>SERVICE WE PROVIDE</h1>
+        <p>Sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt labore dolore magna aliqua suspendisse</p>
+
+    </div>
+
+
+<div className="scw">
+    <div className="cutting">
+        <img src={image38} alt="" />
+        <h2>Hair Cutting Style</h2>
+        <p>Sit amet consectetur adipisci elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <h1>→</h1>
+    </div>
+
+
+
+
+    <div className="washing">
+        <img src={image39} alt="" />
+        <h2>Hair Washing</h2>
+        <p>Sit amet consectetur adipisci elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <h1>→</h1>
+
+    </div>
+
+
+
+    <div className="treat">
+        <img src={image40} alt="" />
+        <h2>Body Treatments</h2>
+        <p>Sit amet consectetur adipisci elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <h1>→</h1>
+
+    </div>
+     </div>
+
+
+<div className="sss">
+
+
+     <div className="spa">
+        <img src={image41} alt="" />
+        <h2>Beauty & Spa</h2>
+        <p>Sit amet consectetur adipisci elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <h1>→</h1>
+
+     </div>
+
+
+     <div className="shaving">
+
+        <img src={image42} alt="" />
+        <h2>Stylish Shaving</h2>
+        <p>Sit amet consectetur adipisci elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <h1>→</h1>
+
+     </div>
+
+
+
+
+     <div className="mhc">
+
+        <img src={image43} alt="" />
+        <h2>Multi Hair Colors</h2>
+        <p>Sit amet consectetur adipisci elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <h1>→</h1>
+
+     </div>
+     </div>
+
+    </div>
+)
+
+
+
+}
+
+USER ADD.JSX
+
+import "./CSS/style.css"
+import image44 from "./assets/image44.png"
+import image45 from "./assets/image45.png"
+import image46 from "./assets/image46.png"
+import image47 from "./assets/image47.png"
+import image48 from "./assets/image48.png"
+import image49 from "./assets/image49.png"
+import image50 from "./assets/image50.png"
+import image51 from "./assets/image51.png"
+import image52 from "./assets/image52.png"
+import image53 from "./assets/image53.png"
+import image54 from "./assets/image54.png"
+import image55 from "./assets/image55.png"
+import image56 from "./assets/image56.png"
+import image57 from "./assets/image57.png"
+import image58 from "./assets/image58.png"
+
+export default function UserAdd() {
+
+
+
+
+    function show() {
+        const cards = document.querySelectorAll(".cc1, .cc2, .cc3, .cc4");
+        const logo = document.querySelector(".logo");
+        const logo1 = document.querySelector(".logo1");
+        const logo2 = document.querySelector(".logo2");
+        const logo3 = document.querySelector(".logo3");
+        const logo4 = document.querySelector(".logo4");
+
+        cards.forEach(card => {
+            card.style.display = (card.style.display === "none") ? "flex" : "none";
+        });
+
+        if (logo) logo.style.display = "none";
+        if (logo1) logo1.style.display = "none";
+        if (logo2) logo2.style.display = "none";
+        if (logo3) logo3.style.display = "none";
+        if (logo4) logo4.style.display = "none";
+    }
+
+    function show1() {
+
+        const logo4 = document.querySelector(".logo4")
+        const logo3 = document.querySelector(".logo3")
+        const logo = document.querySelector(".logo");
+        const logo1 = document.querySelector(".logo1");
+        const logo2 = document.querySelector(".logo2");
+        const cards = document.querySelectorAll(".cc1, .cc2, .cc3, .cc4");
+
+        // Toggle logo visibility
+        if (logo) {
+            const isHidden = window.getComputedStyle(logo).display === "none";
+            logo.style.display = isHidden ? "block" : "none";
+        }
+
+        cards.forEach(card => card.style.display = "none");
+        if (logo1) logo1.style.display = "none";
+        if (logo2) logo2.style.display = "none";
+        if (logo3) logo3.style.display = "none";
+        if (logo4) logo4.style.display = "none";
+
+
+
+    }
+
+    function show2() {
+        const logo4 = document.querySelector(".logo4")
+
+
+        const logo3 = document.querySelector(".logo3")
+        const logo1 = document.querySelector(".logo1");
+        const logo = document.querySelector(".logo");
+        const logo2 = document.querySelector(".logo2");
+
+        const cards = document.querySelectorAll(".cc1, .cc2, .cc3, .cc4");
+
+        if (logo1) {
+            const isHidden = window.getComputedStyle(logo1).display === "none";
+            logo1.style.display = isHidden ? "flex" : "none";
+        }
+
+        if (logo) logo.style.display = "none";
+        if (logo2) logo2.style.display = "none";
+        if (logo3) logo3.style.display = "none";
+        if (logo4) logo4.style.display = "none";
+
+
+
+
+        cards.forEach(card => card.style.display = "none");
+    }
+
+    function show3() {
+        const logo4 = document.querySelector(".logo4")
+
+        const logo3 = document.querySelector(".logo3")
+        const logo2 = document.querySelector(".logo2");
+        const logo = document.querySelector(".logo");
+        const logo1 = document.querySelector(".logo1");
+        const cards = document.querySelectorAll(".cc1, .cc2, .cc3, .cc4");
+
+        if (logo2) {
+            const isHidden = window.getComputedStyle(logo2).display === "none";
+            logo2.style.display = isHidden ? "flex" : "none";
+        }
+
+        if (logo) logo.style.display = "none";
+        if (logo1) logo1.style.display = "none";
+        if (logo3) logo3.style.display = "none";
+        if (logo4) logo4.style.display = "none";
+
+
+
+
+        cards.forEach(card => card.style.display = "none");
+    }
+
+
+    function show4() {
+        const logo4 = document.querySelector(".logo4")
+
+        const logo3 = document.querySelector(".logo3")
+        const logo2 = document.querySelector(".logo2");
+        const logo = document.querySelector(".logo");
+        const logo1 = document.querySelector(".logo1");
+        const cards = document.querySelectorAll(".cc1, .cc2, .cc3, .cc4");
+
+        if (logo3) {
+            const isHidden = window.getComputedStyle(logo3).display === "none";
+            logo3.style.display = isHidden ? "flex" : "none";
+        }
+
+        if (logo) logo.style.display = "none";
+        if (logo1) logo1.style.display = "none";
+        if (logo2) logo2.style.display = "none";
+        if (logo4) logo4.style.display = "none";
+
+
+        cards.forEach(card => card.style.display = "none");
+    }
+
+
+
+
+    function show5() {
+
+
+        const logo4 = document.querySelector(".logo4")
+        const logo3 = document.querySelector(".logo3")
+        const logo2 = document.querySelector(".logo2");
+        const logo = document.querySelector(".logo");
+        const logo1 = document.querySelector(".logo1");
+        const cards = document.querySelectorAll(".cc1, .cc2, .cc3, .cc4");
+
+        if (logo4) {
+            const isHidden = window.getComputedStyle(logo4).display === "none";
+            logo4.style.display = isHidden ? "flex" : "none";
+        }
+
+        if (logo) logo.style.display = "none";
+        if (logo1) logo1.style.display = "none";
+        if (logo2) logo2.style.display = "none";
+        if (logo3) logo3.style.display = "none";
+
+
+        cards.forEach(card => card.style.display = "none");
+    }
+
+
+
+
+
+
+
+
+
+
+    return (
+
+
+        <div>
+
+
+
+            <div className="awesome" style={{
+                backgroundImage: `url(${image44})`,
+                backgroundSize: "cover",
+                minHeight: "650px",
+                height: "auto",
+                backgroundPosition: "left",
+                marginTop: "60px",
+                paddingBottom: "40px"
+
+
+            }}>
+
+                <h1>AWESOME PRICINNG PLAN</h1>
+                <p>Sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt labore dolore magna aliqua suspendisse</p>
+
+
+
+
+                <div className="back">
+                    <div className="allbtn">
+
+                        <div className="allprice">
+                            <button onClick={show}>
+                                <img src={image53} alt="All Pricing Icon" />
+                                <span>ALL PRICING</span>
+                            </button>
+                        </div>
+
+
+                        <div className="allprice">
+                            <button onClick={show1}>
+                                <img src={image54} alt="All Pricing Icon" />
+                                <span>Beauty & Spa</span>
+                            </button>
+                        </div>
+
+                         <div className="allprice">
+                            <button onClick={show2}>
+                                <img src={image55} alt="All Pricing Icon" />
+                                <span>Body Treatments</span>
+                            </button>
+                            </div>
+                         <div className="allprice  face">
+                            <button onClick={show3}>
+                                <img src={image56} alt="All Pricing Icon" />
+                                <span>Face Washing</span>
+                            </button>
+                        </div>
+
+                        <div className="allprice medi">
+                            <button onClick={show4}>
+                                <img src={image57} alt="All Pricing Icon" />
+                                <span>Meditations</span>
+                            </button>
+                        </div>
+
+                        <div className="allprice shav">
+                            <button onClick={show5}>
+                                <img src={image58} alt="All Pricing Icon" />
+                                <span>Shaving</span>
+                            </button>
+                        </div> 
+                    </div>
+
+
+
+
+
+                     <div className="cc1">
+                        <div className="card1">
+                            <img src={image45} alt="" />
+
+                            <div className="card1-content">
+                                <h1>Hair Cutting & Fitting</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card1-price">$89</div>
+
+                        </div>
+
+
+
+                        <div className="card2">
+                            <img src={image46} alt="" />
+
+                            <div className="card2-content">
+                                <h1>Shaving & Facial</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card2-price">$45</div>
+
+                        </div>
+                    </div>
+
+
+
+
+
+
+                    <div className="cc2">
+
+
+                        <div className="card3">
+                            <img src={image47} alt="" />
+
+                            <div className="card3-content">
+                                <h1>Hair Color Wash</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card3-price">$35</div>
+
+                        </div>
+
+
+
+                        <div className="card4">
+                            <img src={image48} alt="" />
+
+                            <div className="card4-content">
+                                <h1>Body Massage</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card4-price">$56</div>
+
+                        </div>
+                    </div>
+
+
+
+
+
+
+                    <div className="cc3">
+
+                        <div className="card5">
+                            <img src={image49} alt="" />
+
+                            <div className="card5-content">
+                                <h1>Beauty & Spa</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card5-price">$27</div>
+
+                        </div>
+
+
+
+
+
+                        <div className="card6">
+                            <img src={image50} alt="" />
+
+                            <div className="card6-content">
+                                <h1>Facial & Face Wash</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card6-price">$63</div>
+
+                        </div>
+                    </div>
+
+
+
+
+
+                    <div className="cc4">
+                        <div className="card7">
+                            <img src={image51} alt="" />
+
+                            <div className="card7-content">
+                                <h1>Backbone Massage</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card7-price">$43</div>
+
+                        </div>
+
+                        <div className="card8">
+                            <img src={image52} alt="" />
+
+                            <div className="card8-content">
+                                <h1>Meditation &  Massage</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card8-price">$74</div>
+
+                        </div>
+                    </div>
+
+
+
+
+
+                    <div className="logo">
+
+                        <div className="card9">
+                            <img src={image49} alt="" />
+
+                            <div className="card9-content">
+                                <h1>Beauty & Spa</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card9-price">$27</div>
+
+                        </div>
+                    </div>
+
+
+
+
+
+
+
+
+
+                    <div className="logo1">
+
+
+                        <div className="card10">
+                            <img src={image48} alt="" />
+
+                            <div className="card10-content">
+                                <h1>Body Massage</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card10-price">$56</div>
+
+                        </div>
+
+
+
+                        <div className="card11">
+                            <img src={image51} alt="" />
+
+                            <div className="card11-content">
+                                <h1>Backbone Massage</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card11-price">$43</div>
+
+                        </div>
+                    </div>
+
+
+
+                    <div className="logo2">
+
+
+                        <div className="card12">
+                            <img src={image47} alt="" />
+
+                            <div className="card12-content">
+                                <h1>Hair Color Wash</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card12-price">$35</div>
+
+                        </div>
+
+
+
+
+                        <div className="card12">
+                            <img src={image50} alt="" />
+
+                            <div className="card12-content">
+                                <h1>Facial & Face Wash</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card12-price">$63</div>
+
+                        </div>
+                    </div>
+
+
+
+
+
+                    <div className="logo3">
+
+                        <div className="card13">
+                            <img src={image52} alt="" />
+
+                            <div className="card13-content">
+                                <h1>Meditation &  Massage</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card13-price">$74</div>
+
+                        </div>
+
+                    </div>
+
+
+
+
+                    <div className="logo4">
+
+
+                        <div className="card14">
+                            <img src={image45} alt="" />
+
+                            <div className="card14-content">
+                                <h1>Hair Cutting & Fitting</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card14-price">$89</div>
+
+                        </div>
+
+
+
+                        <div className="card15">
+                            <img src={image46} alt="" />
+
+                            <div className="card15-content">
+                                <h1>Shaving & Facial</h1>
+                                <p>Clean & simple 30-40 minutes</p>
+                            </div>
+
+                            <div className="card15-price">$45</div>
+
+                        </div>
+                    </div>
+                </div>
+            </div> 
+
+        </div>
+
+    )
+
+}
+
+
+USER EDIT.JSX
+
+
+import "./CSS/style.css"
+import image59 from "./assets/image59.png"
+import image60 from "./assets/image60.png"
+import image61 from "./assets/image61.png"
+import image62 from "./assets/image62.png"
+import image63 from "./assets/image63.png"
+import image64 from "./assets/image64.png"
+
+
+
+
+
+export default function UUserEdit() {
+
+    return (
+
+        <div>
+
+            <div className="latest">
+                <h1>LATEST PHOTO GALLERY</h1>
+            </div>
+
+            <div className="sep">
+
+
+                <div className="sit">
+                    <p>Sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt labore dolore magna aliqua suspendisse</p>
+                </div>
+
+
+                <div className="ebtn">
+                    <button>EXPLORE MORE GALLERY</button>
+                </div>
+            </div>
+
+                   <div className="allcontainer">
+
+            <div className="card-container">
+                <img src={image59} alt="" />
+                <div className="card-content">
+                    <h2>Hair Cutting</h2>
+                    <p>Barber and Salon Services</p>
+                    <h1>→</h1>
+
+                </div>
+            </div>
+
+                        <div className="card-container">
+                <img src={image60} alt="" />
+                <div className="card-content">
+                    <h2>Hair Cutting</h2>
+                    <p>Barber and Salon Services</p>
+                    <h1>→</h1>
+
+                </div>
+            </div>
+
+             <div className="card-container">
+                <img src={image61} alt="" />
+                <div className="card-content">
+                    <h2>Hair Cutting</h2>
+                    <p>Barber and Salon Services</p>
+                    <h1>→</h1>
+
+                </div>
+            </div>
+
+             <div className="card-container">
+                <img src={image62} alt="" />
+                <div className="card-content">
+                    <h2>Hair Cutting</h2>
+                    <p>Barber and Salon Services</p>
+                    <h1>→</h1>
+
+                </div>
+            </div>
+            </div>
+
+
+
+
+              <div className="mimg">
+            
+            <div className="larkaimg">
+                <img src={image63} alt="" />
+
+            </div>
+
+
+            <div className="mas">
+                <h1>MAKE APPOINTMENT</h1>
+                <p>Sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt labore dolore magna aliqua suspendisse</p>
+                <input placeholder="Your Full Name" type="text" name="" id="" />
+                <input placeholder="Email Address" type="text" name="" id="" />
+                <div>
+                    <input placeholder="Phone Number" type="text" name="" id="" />
+                    <input placeholder="Select Category" type="text" name="" id="" />
+                </div>
+
+                <div className="dte">
+                    <input type="date" name="" id="" />
+                </div>
+
+                <div className="masbtn">
+                    <button>APPOINTMENT NOW</button>
+                </div>
+            </div>
+            
+
+
+            <div className="picimg">
+                <img src={image64} alt="" />
+            </div>
+                
+              </div>
+
+        </div>
+    )
+
+}
+
+
+World.jsx
+
+import "./CSS/style.css"
+export default function World() {
+
+
+
+
+
+    return (
+
+        <div>
+
+             <div className="footer">
+
+           
+            <div>
+                <h2>QUICK LINKS</h2>
+                    <li><a href="">Our Services</a></li>
+                    <li><a href="">Meet Our Team</a></li>
+                    <li><a href="">Our Portfolio</a></li>
+            </div>
+
+
+            <div>
+                <h2>SERVICES</h2>
+                <li><a href="">Hair Cutting</a></li>
+                <li><a href="">Hair & Design</a></li>
+                <li><a href="">Hair Colors</a></li>
+            </div>
+
+            <div>
+                <h2>CONTACT</h2>
+                <p> 🗺️ 7528 Roberts Ave. Palm Bay, FL 32907</p>
+                <a href=""> <i className="fa-solid fa-phone pho"></i> 0333-3302501</a>
+            </div>
+              </div>
+
+
+
+
+        </div>
+    )
+
+
+}
+
+
+STYLE.CSS
+
+body {
+  margin: 0;
+  padding: 0;
+
+}
+
+.hair p {
+
+  color: white;
+  position: relative;
+  bottom: 20px;
+  border-bottom: 10px dotted red;
+
+}
+
+.hair {
+  position: relative;
+  top: 15px;
+  right: 85px;
+
+
+}
+
+.hair h1 {
+  font-size: 30px;
+
+
+}
+
+
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #111;
+  z-index: 1000;
+  height: 100px;
+
+
+
+}
+
+
+.nav.scrolled {
+  background-color: black;
+  box-shadow: 10px 10px 80px white;
+}
+
+
+
+
+.link {
+  color: white;
+  font-size: 25px;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: brown;
+}
+
+.nav button {
+  background-color: brown;
+  color: white;
+  height: 50px;
+  width: 200px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  transition: all 0.4s ease;
+  position: relative;
+  left: 80px;
+
+}
+
+
+.nav button:hover {
+
+  background-color: green;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 128, 0, 0.6);
+
+}
+
+.navlink {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.hamburger {
+  display: none;
+}
+
+
+
+.barbers {
+  color: white;
+  margin-top: 30px;
+  font-size: 50px;
+  width: 700px;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  padding-top: 140px;
+  margin: auto;
+  position: relative;
+  right: 220px;
+
+
+}
+
+
+.barbers p {
+  font-size: 30px;
+  position: relative;
+  bottom: 90px;
+
+
+}
+
+.barbers button {
+
+  background-color: brown;
+  color: white;
+  height: 50px;
+  width: 300px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  transition: all 0.4s ease;
+  position: relative;
+  bottom: 100px;
+
+
+}
+
+.barbers button:hover {
+
+  background-color: green;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 128, 0, 0.6);
+
+}
+
+
+.service {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.service p {
+  font-size: 25px;
+  width: 700px;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  margin: auto;
+
+}
+
+.cutting {
+  background-color: #FFF5EE;
+  width: 300px;
+  text-align: center;
+  height: 350px;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+
+}
+
+.cutting p {
+  font-size: 20px;
+}
+
+.cutting h1 {
+  background-color: green;
+  width: 50px;
+  margin: auto;
+  color: white;
+}
+
+.cutting:hover h1 {
+  background-color: brown;
+  width: 50px;
+  margin: auto;
+}
+
+
+.cutting h2:hover {
+  color: brown;
+}
+
+
+.washing {
+  background-color: #FFF5EE;
+  width: 300px;
+  text-align: center;
+  height: 350px;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+
+}
+
+.washing p {
+  font-size: 20px;
+}
+
+.washing h1 {
+  background-color: green;
+  width: 50px;
+  margin: auto;
+  color: white;
+}
+
+.washing:hover h1 {
+  background-color: brown;
+  width: 50px;
+  margin: auto;
+}
+
+
+.washing h2:hover {
+  color: brown;
+}
+
+.treat {
+  background-color: #FFF5EE;
+  width: 300px;
+  text-align: center;
+  height: 350px;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+
+}
+
+.treat p {
+  font-size: 20px;
+}
+
+.treat h1 {
+  background-color: green;
+  width: 50px;
+  margin: auto;
+  color: white;
+}
+
+.treat:hover h1 {
+  background-color: brown;
+  width: 50px;
+  margin: auto;
+}
+
+
+.treat h2:hover {
+  color: brown;
+}
+
+.scw {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+
+}
+
+
+.spa {
+  background-color: #FFF5EE;
+  width: 300px;
+  text-align: center;
+  height: 350px;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+
+}
+
+.spa p {
+  font-size: 20px;
+}
+
+.spa h1 {
+  background-color: green;
+  width: 50px;
+  margin: auto;
+  color: white;
+}
+
+.spa:hover h1 {
+  background-color: brown;
+  width: 50px;
+  margin: auto;
+}
+
+
+.spa h2:hover {
+  color: brown;
+}
+
+.shaving {
+  background-color: #FFF5EE;
+  width: 300px;
+  text-align: center;
+  height: 350px;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+
+}
+
+.shaving p {
+  font-size: 20px;
+}
+
+.shaving h1 {
+  background-color: green;
+  width: 50px;
+  margin: auto;
+  color: white;
+}
+
+.shaving:hover h1 {
+  background-color: brown;
+  width: 50px;
+  margin: auto;
+}
+
+
+.shaving h2:hover {
+  color: brown;
+}
+
+
+.mhc {
+  background-color: #FFF5EE;
+  width: 300px;
+  text-align: center;
+  height: 350px;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+
+}
+
+.mhc p {
+  font-size: 20px;
+}
+
+.mhc h1 {
+  background-color: green;
+  width: 50px;
+  margin: auto;
+  color: white;
+}
+
+.mhc:hover h1 {
+  background-color: brown;
+  width: 50px;
+  margin: auto;
+}
+
+
+.mhc h2:hover {
+  color: brown;
+}
+
+
+.sss {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+
+
+.awesome {
+  text-align: center;
+  color: white;
+  padding-top: 30px;
+}
+
+.awesome p {
+  font-size: 30px;
+  width: 700px;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  margin: auto;
+}
+
+
+
+
+
+.allbtn {
+
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin-top: 40px;
+  padding-top: 40px;
+
+
+}
+
+.allbtn button {
+  height: 100px;
+  border-radius: 10px;
+  border: none;
+  background-color: white;
+  width: 160px;
+  color: black;
+
+
+}
+
+
+
+.card1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card1 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+
+.card1-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+}
+
+
+.card1-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card2 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card2-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card2-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+.cc1 {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+
+
+
+
+
+
+.card3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card3 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card3-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card3-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.card4 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card4 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card4-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card4-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+.cc2 {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+
+
+
+
+
+
+.card5 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card5 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card5-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card5-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+
+
+
+
+
+.card6 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card6 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card6-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card6-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+.cc3 {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+.card7 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card7 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card7-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card7-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+
+
+
+
+
+
+
+
+.card8 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card8 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card8-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card8-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+
+.cc4 {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+
+
+.cc1,
+.cc2,
+.cc3,
+.cc4 {
+  display: none;
+}
+
+
+
+
+
+
+
+.card9 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+  margin-left: 55px;
+}
+
+
+.card9 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card9-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card9-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+.logo {
+  display: none;
+}
+
+
+
+
+
+
+
+
+
+
+.card10 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card10 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card10-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card10-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+
+
+
+
+
+
+
+.card11 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card11 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card11-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card11-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+.logo1 {
+
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  display: none;
+
+
+}
+
+
+
+
+
+
+
+
+
+.card12 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card12 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card12-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card12-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card13 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card13 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card13-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card13-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+.logo2 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+
+  display: none;
+}
+
+
+
+
+
+.card13 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+  margin-left: 55px;
+}
+
+
+.card13 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card13-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card13-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+.logo3 {
+  display: none;
+}
+
+
+
+
+
+
+
+.card14 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card14 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card14-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card14-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.card15 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3e9;
+  border-radius: 12px;
+  color: black;
+  width: 600px;
+  margin-top: 40px;
+}
+
+
+.card15 img {
+  width: 100%;
+  border-radius: 50%;
+  position: relative;
+  left: 160px;
+
+}
+
+.card15-content p {
+  padding-bottom: 20px;
+  font-size: 25px;
+
+}
+
+
+.card15-price {
+  position: relative;
+  right: 160px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #d49048;
+}
+
+
+
+
+
+
+
+
+.logo4 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+
+  display: none;
+}
+
+
+
+
+
+
+
+
+
+
+.allprice button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 20px 30px;
+  border-radius: 12px;
+  cursor: pointer;
+  height: 150px;
+  font-size: 18px;
+  width: 175px;
+
+}
+
+.allprice button:focus {
+  background-color: lightblue;
+  color: white;
+}
+
+
+.allprice img {
+  width: 240px;
+  height: 70px;
+  object-fit: contain;
+  margin-bottom: 10px;
+
+
+}
+
+
+
+
+.back {
+  background-color: white;
+  min-height: 430px;
+  margin: auto;
+  width: 1300px;
+  height: auto;
+  padding-bottom: 50px;
+}
+
+
+
+
+.latest {
+  text-align: center;
+  margin-right: 490px;
+
+}
+
+
+.sit p {
+  font-size: 20px;
+  width: 700px;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+
+.ebtn button {
+
+  background-color: brown;
+  color: white;
+  height: 50px;
+  width: 200px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.4s ease;
+  position: relative;
+  left: 80px;
+
+}
+
+
+.ebtn button:hover {
+
+  background-color: green;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 128, 0, 0.6);
+
+}
+
+
+
+
+
+
+
+.sep {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+
+
+
+
+.card-container {
+  position: relative;
+  width: 270px;
+  height: 400px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+  transition: transform 0.3s ease;
+  margin-left: 20px;
+}
+
+.card-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+.card-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 190px;
+  height: 240px;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  opacity: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+.card-container:hover .card-content {
+  opacity: 1;
+}
+
+.card-content h2 {
+  margin: 0;
+  font-size: 30px;
+  color: cyan;
+}
+
+.card-content p {
+  margin-top: 10px;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.card-content h1 {
+  background-color: white;
+  color: black;
+  width: 40px;
+  margin: auto;
+  cursor: pointer;
+}
+
+.allcontainer {
+  display: flex;
+  justify-content: center;
+}
+
+
+.mimg {
+  display: flex;
+  justify-content: center;
+  margin-top: 140px;
+
+
+}
+
+
+
+.mas {
+  font-size: 20px;
+  width: 700px;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  text-align: center;
+  background-color: peru;
+  height: 681px;
+  color: white
+}
+
+
+
+.mas input {
+  margin: 20px;
+  height: 40px;
+  width: 290px;
+}
+
+.mas input::placeholder {
+  font-size: 20px;
+  padding-left: 10px;
+}
+
+
+.dte input {
+  width: 630px;
+  height: 70px;
+  padding: 10px;
+  font-size: 20px;
+}
+
+.dte input[type="date"] {
+  text-transform: uppercase;
+}
+
+
+.masbtn button {
+  height: 50px;
+  margin-top: 50px;
+  width: 660px;
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  font-size: 20px;
+
+}
+
+.masbtn button:hover {
+  background-color: white;
+  color: black;
+}
+
+
+
+.larkaimg img {
+
+  width: 220px;
+}
+
+
+
+.picimg img {
+  width: 220px;
+}
+
+
+.footer {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 40px;
+  background-color: #111;
+  color: white;
+}
+
+.footer a {
+  text-decoration: none;
+  color: white;
+  font-size: 25px;
+}
+
+.footer p {
+  font-size: 25px;
+}
+
+
+.footer a:hover {
+  color: chartreuse;
+}
+
+
+.hamburger {
+  display: none;
+}
+
+
+.pho {
+  color: green;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 600px) {
+  .nav {
+    flex-direction: column;
+    height: auto;
+    padding: 20px 10px;
+    align-items: flex-start;
+  }
+
+
+
+  .hair {
+    margin-left: 100px;
+  }
+
+  .hamburger {
+    font-size: 30px;
+    cursor: pointer;
+    color: white;
+    position: absolute;
+    right: 50px;
+    top: 60px;
+    display: block;
+  }
+
+  .navlink {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: #111;
+    width: 100%;
+    display: none;
+    position: relative;
+    right: 10px;
+
+  }
+
+  .navlink.open {
+    display: flex;
+  }
+
+  .link {
+    font-size: 20px;
+  }
+
+  .nav button {
+    width: 80%;
+    left: 0;
+  }
+
+  .barbers {
+    color: white;
+    font-size: 28px;
+    width: 100%;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+    margin: 0 auto;
+    position: static;
+    padding: 20px;
+    box-sizing: border-box;
+    padding-top: 160px;
+    text-align: center;
+  }
+
+  .barbers p {
+    font-size: 18px;
+    position: static;
+    margin-top: 20px;
+  }
+
+  .barbers button {
+    background-color: brown;
+    color: white;
+    height: 45px;
+    width: 90%;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: all 0.4s ease;
+    position: static;
+    margin-top: 30px;
+  }
+
+
+
+  .service {
+    padding: 20px;
+    text-align: center;
+    padding-top: 340px;
+  }
+
+  .service p {
+    font-size: 16px;
+    line-height: 1.5;
+    width: 100%;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+  }
+
+  .service h1 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  .scw,
+  .sss {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    /* Optional spacing between items */
+    padding: 10px;
+  }
+
+  .cutting h1 {
+    padding-bottom: 8px;
+  }
+
+  .washing h1 {
+    padding-bottom: 8px;
+  }
+
+  .treat h1 {
+    padding-bottom: 8px;
+  }
+
+  .spa h1 {
+    padding-bottom: 8px;
+  }
+
+  .shaving h1 {
+    padding-bottom: 8px;
+  }
+
+
+  .mhc h1 {
+    padding-bottom: 8px;
+  }
+
+
+
+
+  .awesome p {
+    width: 100%;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+    font-size: 21px;
+  }
+
+  .back {
+    margin: auto;
+    width: 100%;
+    position: static;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+
+
+  .allbtn button {
+
+    width: 85px;
+    font-size: 15px;
+    height: 70px;
+
+  }
+
+  .allbtn img {
+    display: none;
+  }
+
+
+  .card1,
+  .card2,
+  .card3,
+  .card4,
+  .card5,
+  .card6,
+  .card7,
+  .card8,
+  .card9,
+  .card10,
+  .card11 {
+    flex-direction: column;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .card1 img,
+  .card2 img,
+  .card3 img,
+  .card4 img,
+  .card5 img,
+  .card6 img,
+  .card7 img,
+  .card8 img,
+  .card9 img,
+  .card10 img,
+  .card11 img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    position: static;
+    display: block;
+  }
+
+  .card1-price,
+  .card2-price,
+  .card3-price,
+  .card4-price,
+  .card5-price,
+  .card6-price,
+  .card7-price,
+  .card8-price,
+  .card9-price,
+  .card10-price,
+  .card11-price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #d49048;
+    position: static;
+    margin-top: 10px;
+  }
+
+  .card1-content p,
+  .card2-content p,
+  .card3-content p,
+  .card4-content p,
+  .card5-content p,
+  .card6-content p,
+  .card7-content p,
+  .card8-content p,
+  .card9-content p,
+  .card10-content p,
+  .card11-content p {
+    font-size: 18px;
+  }
+
+
+
+  .logo1 {
+    flex-direction: column;
+  }
+
+  .cc1 {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .cc1 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+
+  .cc2 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cc3 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cc4 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+
+  .latest {
+    font-size: 12px;
+    line-height: 1.5;
+    width: 100%;
+    overflow-wrap: break-word;
+
+  }
+
+
+  .sep {
+    flex-direction: column;
+  }
+
+  .sit p {
+    font-size: 17px;
+    width: 350px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+    text-align: center;
+  }
+
+
+  .ebtn button {
+
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: all 0.4s ease;
+    text-align: center;
+    position: static;
+    right: 0;
+
+
+  }
+
+  .allcontainer {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    gap: 30px;
+  }
+
+
+  .larkaimg {
+    display: none;
+  }
+
+  .picimg {
+    display: none;
+  }
+
+
+
+  .mas {
+    width: 100%;
+    padding: 20px;
+    height: auto;
+    font-size: 16px;
+  }
+
+  .mas input {
+    width: 90%;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .mas input::placeholder {
+    font-size: 16px;
+    color: black;
+  }
+
+  .dte input[type="date"] {
+    width: 85%;
+    height: 50px;
+    font-size: 18px;
+  }
+
+  .masbtn button {
+    width: 90%;
+    height: 45px;
+    font-size: 18px;
+    margin-left: 13px;
+
+  }
+
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .footer a,
+  .footer p {
+    font-size: 18px;
+  }
+
+  .pho {
+    color: green;
+  }
+
+  .face,
+  .medi,
+  .shav {
+    display: none;
+  }
+
+}
+
+
+
+
+
+
+
+@media (min-width: 601px) and (max-width: 1300px) {
+
+
+
+  .nav {
+    width: 100%;
+    position: fixed;
+    z-index: 1000;
+  }
+
+  .hair {
+    font-size: 10px;
+    position: relative;
+    right: 33px;
+  }
+  
+
+  .navlink button {
+    font-size: 11px;
+    width: 100px;
+    position: relative;
+    left: 30px;
+  }
+
+  .link {
+    font-size: 20px;
+  }
+
+
+  .barbers {
+    color: white;
+    font-size: 48px;
+    width: 60%;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+    padding: 20px;
+    padding-top: 140px;
+    text-align: left;
+    box-sizing: border-box;
+    right: 200px;
+  }
+
+  .barbers p {
+    font-size: 20px;
+    width: 70%;
+    padding-top: 40px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+  }
+
+  .barbers button {
+    background-color: brown;
+    color: white;
+    height: 45px;
+    width: 70%;
+    border: none;
+    border-radius: 10px;
+    font-size: 28px;
+    transition: all 0.4s ease;
+  }
+
+  .medi,
+  .shav {
+    display: none;
+  }
+
+
+
+
+
+
+
+  .cc1 {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .cc1 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+
+  .cc2 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cc3 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cc4 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+ 
+
+
+  .logo1 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  .logo2 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+
+
+.service h1{
+  font-size: 30px;
+}
+
+.service p{
+ width: 50%;
+ font-size: 20px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+    text-align: center;
+}
+.service{
+  padding-top: 130px;
+}
+
+.scw {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start; 
+  gap: 20px;
+  flex-wrap: wrap; 
+  justify-content: center; 
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.cutting,
+.washing,
+.treat {
+  width: 300px;
+  box-sizing: border-box;
+  height: auto;
+}
+
+
+.sss {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start; 
+  gap: 20px;
+  flex-wrap: wrap; 
+  justify-content: center; 
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+.spa,
+.shaving,
+.mhc{
+  width: 300px;
+  box-sizing: border-box;
+  height: auto;
+}
+
+
+.allprice{
+  width: 20px;
+  margin: auto;
+}
+
+.face{
+  display: none;
+}
+
+.back {
+    margin: auto;
+    width: 100%;
+    position: static;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+
+
+  .allbtn button {
+
+    width: 155px;
+    font-size: 15px;
+    height: 150px;
+    position: relative;
+    right: 80px;}
+
+
+
+.sit p{
+  font-size: 20px;
+}
+
+.sep{
+  flex-direction: column;
+  align-items: center;
+}
+
+.latest{
+  margin: auto;
+}
+
+.ebtn button{
+  margin-right: 140px;
+}
+
+
+
+.allcontainer{
+  margin-top: 40px;
+}
+
+
+}
+
+
+
+
+
+
+
